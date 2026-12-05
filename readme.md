@@ -3,23 +3,26 @@
 </a>
 
 # JSON Fortune (`fortune-json`)
-A supplemental script that allow `fortune` to output quotes from a custom database in `.json` format, rather than just `.dat` files.
+A fortune (cowsay) like app that outputs quotes from a `json` array to a shell. 
 
 ## Installation
 ### Dependencies 
 * `jq`
-* `cowfortune`
+* `make`
+* `git`
 
 | Distribution | Install Command |
 | ------------ | --------------- | 
-| Arch Linux | `sudo pacman -Syu git make jq cowfortune` |
-| Fedora | `sudo dnf install cowsay fortune-mod git make` |
-| Ubuntu | `sudo apt update; sudo apt install cowsay fortune-mod git make` |
+| Arch Linux | `sudo pacman -Syu git make jq` |
+| Fedora | `sudo dnf install git make jq` |
+| Ubuntu | `sudo apt update; sudo apt install git make jq` |
 
 ### Manual Install
 1. Clone this repository: 
 ```bash
 git clone https://github.com/makccr/fortune-json
+# or 
+git clone https://codeberg.org/makccr/fortune-json
 ```
 2. Build from source: 
 ```bash
